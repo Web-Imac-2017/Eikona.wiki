@@ -1,10 +1,11 @@
 # Autoloader
 
 L'autoloader permet de charger dynamiquement les classes utilisées.
-Il va chercher une classes appelé dans les dossiers suivants:
+Il va chercher les classes appelées dans les dossiers suivants:
 * models/
 * views/
 * controllers/
+* Library/
 
 La methode **staticLoads()** permet de spécifier des fichiers à inclure en tout temps.
 
