@@ -20,4 +20,5 @@ Enregistre un nouvel utilisateur dans la base de données (compte non activé)
 <input type="password" name="user_passwd" required>  
 <input type="password" name="user_passwd_confirm" required>
 ```
+### Response
 
