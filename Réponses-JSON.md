@@ -103,3 +103,4 @@ Liste des codes HTML:
 504: 'Gateway Time-out'
 505: 'HTTP Version not supported'
 ```
+[HTTP code](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP)
