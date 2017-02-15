@@ -10,13 +10,13 @@ Session::write("userName", "Utilisateur42");
 ```
 Cette action va a voir pour effet d'insérer la variable `userName` contenant `Utilisateur42` dans la session. Ces deux informations sont cryptés avant l'insertion.
 
-## Lire une variable de la session
+# Lire une variable de la session
 ```
 Session::read("userName");
 ```
 Cette action va regarder si une variable "userName" existe dans la session, et en retourne la valeur décrypté le cas échéant.
 
-## Notes sur l'utilisation des sessions
+# Notes sur l'utilisation des sessions
 * Il est possible d'insérer des tableaux (*array*) dans la session. Il est cependant nécessaire de serializer ces derniers au moyen de la fonction `json_encode`.  
 * Les variables "USER_INFOS", "OBSOLETE", et "TIMECODE" sont réservées par la classe **Sessions**. Les fonctions `write` et `read` ne traiterons pas de requêtes en lien avec ces variables.
 * L'ouverture de la session est prise en charge par `do.php`. La session est donc directement utilisable dans les contrôleurs sans actions particulières.
