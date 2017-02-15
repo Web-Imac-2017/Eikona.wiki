@@ -5,10 +5,19 @@ Il faudra que les **champs input des vues** respectent des conventions définies
 La valeur de l'attribut **name** des champs input présents dans les formulaire a exactement **la même valeur que le nom du champ correspondant dans la base de données.**  
   
 Par ex :
-`<input type="email" name="user_email" placeholder="Email" required>`  
+```html 
+<input type="email" name="user_email" placeholder="Email" required>
+```
 va récupérer l'email de l'utilisateur et le renvoyer au contrôleur.  
   
 La liste des différentes **name** selon les actions des utilisateurs est définie ci-dessous en détail
-# **Inscription**
-# **Activation**
-# **Connexion**
+## ::register()
+Enregistre un nouvel utilisateur dans la base de données (compte non activé)
+### Input  
+```html
+<input type="text" name="user_name" required>  
+<input type="email" name="user_email" required>  
+<input type="password" name="user_passwd" required>  
+<input type="password" name="user_passwd_confirm" required>
+```
+
