@@ -22,3 +22,22 @@ Enregistre un nouvel utilisateur dans la base de données (compte non activé)
 ```
 ### Response
 
+## ::signIn()
+Permet à un utilisateur de se connecter et d'avoir accès aux services d'un membre connecté.  
+### Input  
+```html
+<input type="email" name="user_email" required>  
+<input type="password" name="user_passwd" required>  
+```  
+### Response
+
+## ::activate()
+Permet à l'utilisateur d'activer son compte et de pouvoir ensuite se connecter.  
+Un mail est envoyé à l'utilisateur qui pourra activer son compte directement depuis sa boîte mail. Cependant, les formulaires ne s'affichent pas sur tous les webmails. C'est pourquoi il faut un **formulaire caché - input de type hidden -** pour que l'user puisse activer son compte dans ce cas.
+```html
+<input type="hidden" name="user_id" required>  
+<input type="hidden" name="user_key" required>  
+```  
+### Response
+
+
