@@ -22,7 +22,7 @@ Cette action va regarder si une variable "userName" existe dans la session, et e
 * L'ouverture de la session est prise en charge par `do.php`. La session est donc directement utilisable dans les contrôleurs sans actions particulières.
 
 # Méthodes
-Toutes les méthodes de la classe **Session** sont publiques et statiques. Il n'est pas nécessaire d'instance la classe pour pouvoir utiliser ces fonctions.
+Toutes les méthodes de la classe **Session** sont publiques et statiques. Il n'est pas nécessaire d'instancier la classe pour pouvoir utiliser ces fonctions.
 
 ## Open()
 **Open** se charge de démarrer la session. La validité de cette dernière sera traité à ce moment.
