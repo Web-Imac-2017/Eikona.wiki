@@ -63,7 +63,9 @@ Génère le code JSON et l'imprime à l'écran.
 $send()$ va aussi définir le contenu de la page comme `application/json`
 
 # Codes HTML
-Liste des codes HTML:
+[Liste exhaustive des codes HTTP](http://www.restapitutorial.com/httpstatuscodes.html)  
+
+**Codes courants**:
 ```
 100: 'Continue'
 101: 'Switching Protocols'
@@ -103,4 +105,3 @@ Liste des codes HTML:
 504: 'Gateway Time-out'
 505: 'HTTP Version not supported'
 ```
-[HTTP code](https://fr.wikipedia.org/wiki/Liste_des_codes_HTTP)
