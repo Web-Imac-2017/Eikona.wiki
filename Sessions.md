@@ -28,25 +28,32 @@ Toutes les méthodes de la classe **Session** sont publiques et statiques. Il n'
 **Open** se charge de démarrer la session. La validité de cette dernière sera traité à ce moment.
 Cette fonction ne prend pas d'argument, et ne retourne rien.
 
-## renewKey([$destroyOldSession])
+## initSession()
+Cette fonction insère l'adresse IP de l'utilisateur ainsi que son userAgent afin d'assurer une identification.
+
+## renewKey()
 Cette fonction permet de générer un nouvel ID pour la session.
-**Attention**, si `$destroyOldSession` est omis, ou à false, la session ne sera pas vidée avec que l'idée ne soit changé, et le contenu deviendras alors illisible.
 Cette fonction ne retourne rien.
+
+## sessionIsValid()
+Cette fonction retourne `true` si la session en cours n'est pas obsolète.
 
 ## keyIsValid()
 Cette fonction retourne `true` si la session en cours est bien celle de l'utilisateur.
 
-## encrypt($string[, $silent])
+## encrypt($string[, $silent[, $key]])
 **Encrypt** permet de crypter une chaine de caractère au moyen de l'algorithme `aes-256-ctr`.
 La chaine encodée est retournée par la fonction.
 En cas d'erreur, une Exception est retournée. Le paramètre `$silent` permet de ne pas lancer d'Exception mais juste de retourner false en cas d'échec.  
 
-La clé utilisé par l'algorithme est l'identifiant de session.
+La variable $key permet de spécifier la clé à utiliser pour l'encryption. Il s'agit de l'identifiant de la session par défaut.
 
-## decrypt($string[, $silent])
+## decrypt($string[, $silent[, $key]])
 **Decrypt** permet de décoder une chaine de caractère précédemment encodée avec la fonction **Encrypt**.
 La chaine décodée est retournée par la fonction.
 En cas d'erreur, une Exception est retournée. Le paramètre `$silent` permet de ne pas lancer d'Exception mais juste de retourner false en cas d'échec.  
+
+La variable $key permet de spécifier la clé à utiliser pour le décryptage. Il s'agit de l'identifiant de la session par défaut.
 
 ## read($vName)
 **read** va chercher la valeur demandée dans la session et retourne sa valeur décryptée. La fonctionne ne retourne rien si la valeur n'a pas été trouvée.
@@ -56,9 +63,8 @@ En cas d'erreur, une Exception est retournée. Le paramètre `$silent` permet de
 La valeur est automatiquement encodée avant d'être insérée.
 La fonction ne retourne rien.
 
-## destroy()
-Cette fonction détruit la session, ainsi que le cookie de session associé.
-
+## remove($vName)
+Cette fonction supprime la variable nommée de la session. Elle retourne false en cas d'échec. 
 
 
 
